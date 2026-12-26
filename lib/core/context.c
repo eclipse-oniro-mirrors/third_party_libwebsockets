@@ -1863,7 +1863,6 @@ lws_pt_destroy(struct lws_context_per_thread *pt)
 		if (pt->pipe_wsi == wsi) {
 			pt->pipe_wsi = NULL;
 		}
-	}
 		__lws_free_wsi(wsi);
 
 	} lws_end_foreach_dll_safe(d, d1);
